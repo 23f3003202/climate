@@ -1,0 +1,7 @@
+{
+  "prompt": "A vast barren landscape turning from cool blue at the left to scorching red at the right, where the ground is cracked and cracked deeper toward the right, each fissure representing decades of warming; rising golden light at the horizon showing accelerating heat over time; no graph axes or labels, but the scene itself communicates a century of rising temperatures; hyper‑detailed, emotional, cinematic lighting, tactile textures, evoke urgency and loss of a world heating too fast.",
+  "model": "Midjourney v6.1",
+  "dataset_name": "Global Surface Temperature Anomalies",
+  "dataset_url": "https://data.giss.nasa.gov/gistemp/",
+  "insight": "Global land and ocean surface temperatures have warmed dramatically over the past century, accelerating in recent decades."
+}
